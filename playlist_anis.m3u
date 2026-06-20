@@ -1,0 +1,42 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AnisFM2-UA" tvg-name="Anis FM 2 (UA)" group-title="Audio Commentary",راديو أنيس 2 (سيرفر أوكرانيا)
+http://anisfm.pp.ua/2
+
+#EXTINF:-1 tvg-id="AnisFM2" tvg-name="Anis FM 2 (Iran)" group-title="Audio Commentary",راديو أنيس 2 (سيرفر إيران)
+http://anisfm.dpdns.org/2
+
+#EXTINF:-1 tvg-id="AnisFM2Low-DDNS" tvg-name="Anis FM 2 Low (DDNS)" group-title="Audio Commentary",راديو أنيس 2 - نت ضعيف (DDNS)
+http://anisfm2low.ddns.net
+
+#EXTINF:-1 tvg-id="AnisFM2Low-UA" tvg-name="Anis FM 2 Low (UA)" group-title="Audio Commentary",راديو أنيس 2 - نت ضعيف (سيرفر أوكرانيا)
+http://anisfm.pp.ua/2L
+
+#EXTINF:-1 tvg-id="AnisFM2Low" tvg-name="Anis FM 2 Low (Iran)" group-title="Audio Commentary",راديو أنيس 2 - نت ضعيف (سيرفر إيران)
+http://anisfm.dpdns.org/2L
+
+#EXTINF:-1 tvg-id="AnisFM3-DDNS" tvg-name="Anis FM 3 (DDNS)" group-title="Audio Commentary",راديو أنيس 3 (جميع المعالجات) - DDNS
+http://anisfm3.ddns.net
+
+#EXTINF:-1 tvg-id="AnisFM3-UA" tvg-name="Anis FM 3 (UA)" group-title="Audio Commentary",راديو أنيس 3 (جميع المعالجات) - أوكرانيا
+http://anisfm.pp.ua/3
+
+#EXTINF:-1 tvg-id="AnisFM3" tvg-name="Anis FM 3 (Iran)" group-title="Audio Commentary",راديو أنيس 3 (جميع المعالجات) - إيران
+http://anisfm.dpdns.org/3
+
+#EXTINF:-1 tvg-id="AnisFM3Low-DDNS" tvg-name="Anis FM 3 Low (DDNS)" group-title="Audio Commentary",راديو أنيس 3 - نت ضعيف (DDNS)
+http://anisfm3low.ddns.net
+
+#EXTINF:-1 tvg-id="AnisFM3Low-UA" tvg-name="Anis FM 3 Low (UA)" group-title="Audio Commentary",راديو أنيس 3 - نت ضعيف (أوكرانيا)
+http://anisfm.pp.ua/3L
+
+#EXTINF:-1 tvg-id="AnisFM3Low" tvg-name="Anis FM 3 Low (Iran)" group-title="Audio Commentary",راديو أنيس 3 - نت ضعيف (إيران)
+http://anisfm.dpdns.org/3L
+
+#EXTINF:-1 tvg-id="AnisFM4-DDNS" tvg-name="Anis FM 4 (DDNS)" group-title="Audio Commentary",راديو أنيس 4 (جميع المعالجات) - DDNS
+http://anisfm4.ddns.net
+
+#EXTINF:-1 tvg-id="AnisFM4-UA" tvg-name="Anis FM 4 (UA)" group-title="Audio Commentary",راديو أنيس 4 (جميع المعالجات) - أوكرانيا
+http://anisfm.pp.ua/4
+
+#EXTINF:-1 tvg-id="AnisFM4" tvg-name="Anis FM 4 (Iran)" group-title="Audio Commentary",راديو أنيس 4 (جميع المعالجات) - إيران
+http://anisfm.dpdns.org/4
